@@ -1,6 +1,6 @@
 Welcome to the G9Synth wiki!
 
-Pre-built releases can be found at: [https://github.com/yilin-zhang/G9Synth/releases](https://github.com/yilin-zhang/G9Synth/releases)
+Pre-built releases are at [https://github.com/yilin-zhang/G9Synth/releases](https://github.com/yilin-zhang/G9Synth/releases)
 
 # Synth Sections
 
@@ -20,7 +20,7 @@ Four sliders on the interface control the ADSR envelope.
 
 ## Vibrato
 
-The vibrato FX is implemented based on delay-line with the modulation of the read pointer by a sine LFO. The vibrato depth and frequency and the mix of dry and wet signals are available on the interface.
+The vibrato FX is implemented based on delay-line with the modulation of the read pointer by a sine LFO. The vibrato depth and frequency and the mix of dry and wet signals are available on the interface. We can easily create a simple chorus effect or frequency modulation using this module.
 
 ## Delay
 
