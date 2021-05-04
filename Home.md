@@ -1,5 +1,7 @@
 Welcome to the G9Synth wiki!
 
+Pre-built releases can be found at: [https://github.com/yilin-zhang/G9Synth/releases](https://github.com/yilin-zhang/G9Synth/releases)
+
 # Synth Sections
 
 ## Oscillators and Modulation
